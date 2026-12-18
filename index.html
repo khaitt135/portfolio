@@ -497,6 +497,12 @@ footer {
   .stat-item{min-width:50%}
   .section-header-label{font-size:15px}
 }
+.blog-lead{font-size:14px;font-weight:300;color:var(--text-2);line-height:1.7;margin:-8px 0 22px;max-width:520px;}
+.notes{list-style:none;display:flex;flex-direction:column;gap:12px;}
+.note{background:rgba(255,255,255,0.48);border:1px solid var(--border);border-radius:12px;padding:16px 18px;}
+.note time{display:block;font-size:10px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-3);margin-bottom:6px;}
+.note p{font-size:14px;font-weight:300;color:var(--text);line-height:1.65;}
+.blog-empty{font-size:13px;font-weight:300;color:var(--text-3);}
 </style>
 </head>
 <body>
@@ -907,34 +913,13 @@ footer {
       <div class="cat-dot" style="background:var(--inter)"></div>
       <div class="cat-title">Blog</div>
       <div class="cat-line"></div>
-      <div class="cat-count">2 published</div>
+      <div class="cat-count">Notes</div>
     </div>
-    <div class="cat-grid">
-      <a class="cat-card int-c" href="https://drive.google.com/file/d/1H95Wx64nSCiOLLFdCgV1t7gtz8ynW_I9/view?usp=sharing" target="_blank" rel="noopener noreferrer">
-        <div class="cat-card-title">An App That Makes You Love Traveling Again</div>
-        <div class="cat-card-sub">Apr 2025. How a smarter transit app could change the way cities move, and the way people feel about them.</div>
-        <div class="cat-card-tags">
-          <span class="ctag">Op-ed</span>
-          <span class="ctag">Data Science</span>
-        </div>
-      </a>
-      <a class="cat-card int-c" href="https://drive.google.com/file/d/18PbEhHHZSkNe4O4lKhN0tpzEubB1PcwR/view?usp=sharing" target="_blank" rel="noopener noreferrer">
-        <div class="cat-card-title">Data Science for Public Transportation</div>
-        <div class="cat-card-sub">Mar 2025. Using real-time data and predictive modeling to improve transit reliability in U.S. metro cities.</div>
-        <div class="cat-card-tags">
-          <span class="ctag">Essay</span>
-          <span class="ctag">Transit</span>
-        </div>
-      </a>
-      <a class="cat-card int-c" href="projects/blog-writing.html">
-        <div class="cat-card-title">Writing notes</div>
-        <div class="cat-card-sub">Drafts in progress on marketing measurement, architecture choices, dashboards, and building as a non-CS major.</div>
-        <div class="cat-card-tags">
-          <span class="ctag">Notes</span>
-          <span class="ctag">In progress</span>
-        </div>
-      </a>
-    </div>
+    <p class="blog-lead">Short thoughts, as they come. Not case studies.</p>
+    <ol class="notes">
+      <!-- newest note first -->
+    </ol>
+    <p class="blog-empty">No notes yet.</p>
   </div>
 </div>
 
